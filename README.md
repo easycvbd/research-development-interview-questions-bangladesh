@@ -1,52 +1,40 @@
-# 🔬 Research and Development Interview Questions Bangladesh | গবেষণা ও উন্নয়ন ইন্টারভিউ প্রশ্ন
+# Research and Development Interview Questions Bangladesh — গবেষণা ও উন্নয়ন ইন্টারভিউ প্রশ্ন
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Interview%20Questions-green) ![Bangla + English](https://img.shields.io/badge/Language-Bangla%20%2B%20English-blue) ![README Only](https://img.shields.io/badge/Repo-README%20Only-orange) ![No Source Code](https://img.shields.io/badge/Source%20Code-None-red)
+R&D অফিসার পদের ভাইভায় **নতুন পণ্যের ফর্মুলা, stability test** আর **গবেষণার ডকুমেন্টেশন** থেকে প্রশ্ন আসেই। এই পেজে **R&D viva questions**-এর নমুনা ও প্রস্তুতির দিকনির্দেশনা দেওয়া হলো।
 
-**Research and Development (R&D) Interview Questions Bangladesh** by **Easy CV BD** helps R&D job seekers prepare for viva with sample questions and practical tips in Bangla and English.
+👉 **[লাইভ R&D প্রশ্ন অনুশীলন করুন](https://easycvbd.com/interview-question-generator/research-development-interview-questions.php)** · [সব interview category](https://easycvbd.com/interview-question-generator/)
 
-**গবেষণা ও উন্নয়ন ইন্টারভিউ প্রশ্ন** — **Easy CV BD**-এর এই গাইড R&D চাকরিপ্রার্থীদের ভাইভার জন্য নমুনা প্রশ্ন ও ব্যবহারিক টিপস বাংলা ও ইংরেজিতে দেয়।
+## নমুনা প্রশ্ন (Sample Questions)
 
-> 📌 **Public demo / SEO guide only.** This repository contains a README only — no main code, no source code, and no copied site code. Sample questions only, not a full question dump.
-> 📌 **শুধু পাবলিক ডেমো / SEO গাইড।** এই রিপোতে শুধু README আছে — কোনো মূল কোড, সোর্স কোড বা সাইটের কপি করা কোড নেই। শুধু নমুনা প্রশ্ন, পুরো প্রশ্নের ডাম্প নয়।
+1. How do you develop a new product formula?
+2. How do you test product stability and quality?
+3. How do you document research findings?
+4. How do you reduce production cost through R&D?
+5. How do you follow safety rules in a lab?
 
-## 🔗 Links / লিংক
+## যেসব বিষয়ে প্রস্তুতি নেবেন
 
-| Page | Link |
-|---|---|
-| 🔬 Live R&D Interview Questions | https://easycvbd.com/interview-question-generator/research-development-interview-questions.php |
-| 🎤 All Interview Categories | https://easycvbd.com/interview-question-generator/ |
-| 🏠 Easy CV BD Main Site | https://easycvbd.com/ |
+- **Formulation** — উপাদান নির্বাচন, পরীক্ষামূলক ব্যাচ ও উন্নতি
+- **Stability ও QC** — স্থিতিশীলতা পরীক্ষা ও মান যাচাইয়ের পদ্ধতি
+- **ডকুমেন্টেশন** — গবেষণার নোট, রিপোর্ট ও তথ্য সংরক্ষণ
+- **Lab safety** — রাসায়নিক ব্যবহার, PPE ও বর্জ্য নিষ্কাশন
 
-## 📝 Sample Questions / নমুনা প্রশ্ন
+## উত্তর দেওয়ার টিপস
 
-| # | English | বাংলা |
-|---|---|---|
-| 1 | How do you develop a new product formula? | নতুন পণ্যের ফর্মুলা কীভাবে তৈরি করেন? |
-| 2 | How do you test product stability and quality? | পণ্যের স্থিতিশীলতা ও মান কীভাবে পরীক্ষা করেন? |
-| 3 | How do you document research findings? | গবেষণার ফলাফল কীভাবে নথিভুক্ত করেন? |
-| 4 | How do you reduce production cost through R&D? | R&D দিয়ে উৎপাদন খরচ কীভাবে কমান? |
-| 5 | How do you follow safety rules in a lab? | ল্যাবে নিরাপত্তা নিয়ম কীভাবে মানেন? |
+- Formulation, QC ও ডকুমেন্টেশনের মৌলিক বিষয় ঝালাই করুন
+- সমস্যা সমাধানের বাস্তব উদাহরণ দিন
+- শিক্ষাগত সার্টিফিকেট ও পরিপাটি CV নিন
 
-## 💡 Interview Tips / ইন্টারভিউ টিপস
+লাইভ পেজে Fresher ও Experienced — দুই স্তরের প্রশ্ন আলাদা করে অনুশীলন করা যায়, সঙ্গে আছে MCQ mock test।
 
-| English | বাংলা |
-|---|---|
-| Know formulation, QC, and documentation basics. | ফর্মুলেশন, QC ও ডকুমেন্টেশনের মৌলিক জানুন। |
-| Give examples of problem solving. | সমস্যা সমাধানের উদাহরণ দিন। |
-| Carry academic certificates and a neat CV. | শিক্ষাগত সার্টিফিকেট ও পরিপাটি CV নিন। |
+## সাধারণ প্রশ্ন
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**আরও প্রশ্ন কোথায় পাব?**
+উপরের লাইভ R&D category পেজে পুরো প্রশ্নের সেট আছে।
 
-Screenshot placeholder — visit the live page above to see the tool. / স্ক্রিনশট প্লেসহোল্ডার — টুলটি দেখতে উপরের লাইভ পেজে যান।
+**Interview-এর আগে CV ঠিক করব কীভাবে?**
+[CV Maker](https://easycvbd.com/resume) দিয়ে সাজিয়ে PDF download করুন।
 
-## 🔑 Keywords / কিওয়ার্ড
+---
 
-research development interview questions bangladesh, r&d viva bd, research officer interview, গবেষণা ও উন্নয়ন ইন্টারভিউ প্রশ্ন, R&D ভাইভা, Easy CV BD
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | Answer |
-|---|---|
-| Is this free? / এটি কি ফ্রি? | Yes, practice on the live Easy CV BD page. / হ্যাঁ, লাইভ Easy CV BD পেজে অনুশীলন করুন। |
-| Does this repo contain code? / এই রিপোতে কি কোড আছে? | No, README only. / না, শুধু README। |
-| Are these all questions? / এগুলোই কি সব প্রশ্ন? | No, sample questions only; see the live page for more. / না, শুধু নমুনা প্রশ্ন; আরও পেতে লাইভ পেজ দেখুন। |
+*Easy CV BD — research and development interview questions, viva tips ও career tools: [easycvbd.com](https://easycvbd.com/)*
